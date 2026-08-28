@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+
+# Never commit anything a snapshot produced. These directories hold copies of real
+# browser cookies while a session is open; the smoke scripts write here.
+pi-passport-*/
+/tmp-profile/
